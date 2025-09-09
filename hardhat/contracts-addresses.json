@@ -1,0 +1,25 @@
+{
+  "localhost": {
+    "ZYToken": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "TokenExchange": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+    "CourseContract": "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+    "ZYStaking": "0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1",
+    "MockUSDT": "0xc6e7DF5E7b4f2A278906862b61205850344D4e7d",
+    "ZYStakingAAVE": "0x4A679253410272dd5232B3Ff7cF5dbB88f295319",
+    "NetworkConfig": "0xa85233C63b9Ee964Add6F2cffe00Fd84eb32338f",
+    "ZYStakingReal": "0xc5a5C42992dECbae36851359345FE25997F5C42d"
+  },
+  "sepolia": {
+    "ZYToken": "0x2a56aC08e920658d1236d3E1EA03B863a3082661",
+    "TokenExchange": "0xe99b996cDD5cd1a0fd19fB96EaFD78bC9Ea7C651",
+    "ZYStakingFinal": "0x65795855441ED6CD5cb1c0cEC190ba4B3CC9168A",
+    "CourseContract": "0xc7bc0c27919A733Ebf796f37cFC1114b0BB103d9",
+    "old": {
+      "TokenExchange": "0x2F99205b2b5525F9F387A15f30D701E2fb7C9B52",
+      "ZYStaking": "0xFe8540778Ce387B6477100dD18B6197Ec795d53F",
+      "ZYStakingOracle": "0x944880A6B6E3A27035a8Bf347A76B697af0E0089",
+      "ZYStakingFinalOld": "0xe058d222C747572E583610a344359372816DA5b4"
+    }
+  },
+  "note": "部署后会自动更新合约地址"
+}

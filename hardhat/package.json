@@ -1,0 +1,28 @@
+{
+  "name": "zy-token-hardhat",
+  "version": "1.0.0",
+  "description": "ZYToken smart contract project",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    
+    "deploy:all:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:token:local": "hardhat run scripts/deployToken.js --network localhost",
+    "deploy:exchange:local": "hardhat run scripts/deployExchange.js --network localhost", 
+    "deploy:course:local": "hardhat run scripts/deployCourse.js --network localhost",
+    
+    "deploy:all:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "deploy:token:sepolia": "hardhat run scripts/deployToken.js --network sepolia",
+    "deploy:exchange:sepolia": "hardhat run scripts/deployExchange.js --network sepolia",
+    "deploy:course:sepolia": "hardhat run scripts/deployCourse.js --network sepolia"
+  },
+  "devDependencies": {
+    "@ethersproject/hdnode": "^5.8.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^17.2.1",
+    "hardhat": "^2.22.0"
+  }
+}
